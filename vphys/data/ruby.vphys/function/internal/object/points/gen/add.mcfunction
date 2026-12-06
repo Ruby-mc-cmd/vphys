@@ -1,0 +1,7 @@
+execute store result storage ruby.vphys:w g.i float 1 run scoreboard players get #i ruby.vphys
+execute store result storage ruby.vphys:w g.j float 1 run scoreboard players get #j ruby.vphys
+execute store result storage ruby.vphys:w g.k float 1 run scoreboard players get #k ruby.vphys
+data modify storage ruby.vphys:w l.x set compute default float {type:"mul",inputs:[{type:"sub",left:{type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"g.i"},{type:"div",left:{type:"storage",storage:"ruby.vphys:w",path:"o.s.x"},right:{type:"storage",storage:"ruby.vphys:w",path:"g.nx"}}]},right:{type:"storage",storage:"ruby.vphys:w",path:"o.h.x"}},0.998f]}
+data modify storage ruby.vphys:w l.y set compute default float {type:"mul",inputs:[{type:"sub",left:{type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"g.j"},{type:"div",left:{type:"storage",storage:"ruby.vphys:w",path:"o.s.y"},right:{type:"storage",storage:"ruby.vphys:w",path:"g.ny"}}]},right:{type:"storage",storage:"ruby.vphys:w",path:"o.h.y"}},0.998f]}
+data modify storage ruby.vphys:w l.z set compute default float {type:"mul",inputs:[{type:"sub",left:{type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"g.k"},{type:"div",left:{type:"storage",storage:"ruby.vphys:w",path:"o.s.z"},right:{type:"storage",storage:"ruby.vphys:w",path:"g.nz"}}]},right:{type:"storage",storage:"ruby.vphys:w",path:"o.h.z"}},0.998f]}
+data modify storage ruby.vphys:w o.pts append from storage ruby.vphys:w l

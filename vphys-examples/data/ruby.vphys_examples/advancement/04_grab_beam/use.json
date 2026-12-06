@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "use": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:stick",
+          "predicates": {
+            "minecraft:custom_data": {
+              "ruby_vphys_grab": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ruby.vphys_examples:04_grab_beam/beam/using"
+  }
+}

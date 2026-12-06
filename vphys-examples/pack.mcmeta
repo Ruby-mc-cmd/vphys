@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Examples for ruby.vphys (requires ruby.vphys)",
+    "min_format": 121,
+    "max_format": 140
+  }
+}

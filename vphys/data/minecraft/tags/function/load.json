@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "p_motion:system/load",
+      "required": false
+    },
+    "ruby.vphys:load"
+  ]
+}

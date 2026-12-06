@@ -1,0 +1,15 @@
+execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk1,distance=..2.3] run function ruby.vphys_examples:04_grab_beam/beam/ray
+execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk2,distance=..2.55] run function ruby.vphys_examples:04_grab_beam/beam/ray
+execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk3,distance=..2.8] run function ruby.vphys_examples:04_grab_beam/beam/ray
+execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk4,distance=..3.05] run function ruby.vphys_examples:04_grab_beam/beam/ray
+execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk5,distance=..3.3] run function ruby.vphys_examples:04_grab_beam/beam/ray
+execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk6,distance=..3.55] run function ruby.vphys_examples:04_grab_beam/beam/ray
+execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk7,distance=..3.8] run function ruby.vphys_examples:04_grab_beam/beam/ray
+execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk8,distance=..4.05] run function ruby.vphys_examples:04_grab_beam/beam/ray
+execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk9,distance=..4.3] run function ruby.vphys_examples:04_grab_beam/beam/ray
+execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk10,distance=..4.55] run function ruby.vphys_examples:04_grab_beam/beam/ray
+execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk11,distance=..4.8] run function ruby.vphys_examples:04_grab_beam/beam/ray
+execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk12,distance=..5.05] run function ruby.vphys_examples:04_grab_beam/beam/ray
+execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk13,distance=..5.3] run function ruby.vphys_examples:04_grab_beam/beam/ray
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk14,distance=..$(r)] run function ruby.vphys_examples:04_grab_beam/beam/ray
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.obj,tag=!ruby.vphys.rk,distance=..$(r)] run function ruby.vphys_examples:04_grab_beam/beam/ray

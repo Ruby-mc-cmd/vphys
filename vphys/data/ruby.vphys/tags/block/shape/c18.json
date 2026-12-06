@@ -1,0 +1,8 @@
+{
+  "values": [
+    {
+      "id": "minecraft:daylight_detector",
+      "required": false
+    }
+  ]
+}

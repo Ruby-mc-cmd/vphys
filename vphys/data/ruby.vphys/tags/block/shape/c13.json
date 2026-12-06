@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "minecraft:mud",
+      "required": false
+    },
+    {
+      "id": "minecraft:soul_sand",
+      "required": false
+    }
+  ]
+}

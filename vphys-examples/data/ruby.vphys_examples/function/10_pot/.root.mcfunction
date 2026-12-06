@@ -1,0 +1,1 @@
+execute rotated ~ 0 run function ruby.vphys:spawn_item {args:{item:{id:"minecraft:decorated_pot",components:{"minecraft:pot_decorations":{front:"minecraft:heart_pottery_sherd",left:"minecraft:skull_pottery_sherd",right:"minecraft:prize_pottery_sherd",back:"minecraft:arms_up_pottery_sherd"}}},size:[0.875,1,0.875],scale:1,mass:10,pos:"^ ^1 ^2.5"}}

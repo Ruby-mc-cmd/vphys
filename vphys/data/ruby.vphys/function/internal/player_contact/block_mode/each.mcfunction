@@ -1,0 +1,15 @@
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk1,distance=..$(k1)] run function ruby.vphys:internal/player_contact/block_mode/touch
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk2,distance=..$(k2)] run function ruby.vphys:internal/player_contact/block_mode/touch
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk3,distance=..$(k3)] run function ruby.vphys:internal/player_contact/block_mode/touch
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk4,distance=..$(k4)] run function ruby.vphys:internal/player_contact/block_mode/touch
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk5,distance=..$(k5)] run function ruby.vphys:internal/player_contact/block_mode/touch
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk6,distance=..$(k6)] run function ruby.vphys:internal/player_contact/block_mode/touch
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk7,distance=..$(k7)] run function ruby.vphys:internal/player_contact/block_mode/touch
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk8,distance=..$(k8)] run function ruby.vphys:internal/player_contact/block_mode/touch
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk9,distance=..$(k9)] run function ruby.vphys:internal/player_contact/block_mode/touch
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk10,distance=..$(k10)] run function ruby.vphys:internal/player_contact/block_mode/touch
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk11,distance=..$(k11)] run function ruby.vphys:internal/player_contact/block_mode/touch
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk12,distance=..$(k12)] run function ruby.vphys:internal/player_contact/block_mode/touch
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk13,distance=..$(k13)] run function ruby.vphys:internal/player_contact/block_mode/touch
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.rk14,distance=..$(k14)] run function ruby.vphys:internal/player_contact/block_mode/touch
+$execute as @e[type=#ruby.vphys:body,tag=ruby.vphys.obj,tag=!ruby.vphys.rk,distance=..$(r)] run function ruby.vphys:internal/player_contact/block_mode/touch

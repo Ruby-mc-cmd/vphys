@@ -1,0 +1,4 @@
+data modify storage ruby.vphys:w clk set compute default float {type:"div",left:{type:"storage",storage:"ruby.vphys:config",path:"max_speed"},right:{type:"max",inputs:[{type:"length",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.v.x"},{type:"storage",storage:"ruby.vphys:w",path:"o.v.y"},{type:"storage",storage:"ruby.vphys:w",path:"o.v.z"}]},0.000001f]}}
+data modify storage ruby.vphys:w o.v.x set compute default float {type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.v.x"},{type:"storage",storage:"ruby.vphys:w",path:"clk"}]}
+data modify storage ruby.vphys:w o.v.y set compute default float {type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.v.y"},{type:"storage",storage:"ruby.vphys:w",path:"clk"}]}
+data modify storage ruby.vphys:w o.v.z set compute default float {type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.v.z"},{type:"storage",storage:"ruby.vphys:w",path:"clk"}]}

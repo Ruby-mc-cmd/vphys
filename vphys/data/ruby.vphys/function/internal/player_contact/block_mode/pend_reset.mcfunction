@@ -1,0 +1,16 @@
+scoreboard players set @s ruby.vphys.q1x 0
+scoreboard players set @s ruby.vphys.q1y 0
+scoreboard players set @s ruby.vphys.q1z 0
+scoreboard players set @s ruby.vphys.q2x 0
+scoreboard players set @s ruby.vphys.q2y 0
+scoreboard players set @s ruby.vphys.q2z 0
+scoreboard players set @s ruby.vphys.q3x 0
+scoreboard players set @s ruby.vphys.q3y 0
+scoreboard players set @s ruby.vphys.q3z 0
+scoreboard players set @s ruby.vphys.q4x 0
+scoreboard players set @s ruby.vphys.q4y 0
+scoreboard players set @s ruby.vphys.q4z 0
+scoreboard players set #qx ruby.vphys 0
+scoreboard players set #qy ruby.vphys 0
+scoreboard players set #qz ruby.vphys 0
+scoreboard players set @s ruby.vphys.qn 0

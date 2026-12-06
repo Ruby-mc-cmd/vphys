@@ -1,0 +1,386 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "ruby.vphys examples",
+    "color": "aqua"
+  },
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": {
+      "text": "Press Scan area first. Objects can't spawn outside the scanned region.",
+      "color": "gray"
+    }
+  },
+  "columns": 3,
+  "pause": false,
+  "after_action": "close",
+  "actions": [
+    {
+      "label": [
+        {
+          "text": "01 ",
+          "color": "green"
+        },
+        {
+          "type": "object",
+          "atlas": "minecraft:items",
+          "sprite": "item/compass_00"
+        },
+        {
+          "text": " Scan area",
+          "color": "green"
+        }
+      ],
+      "tooltip": {
+        "text": "ruby.vphys_examples:01_scan_area/.root"
+      },
+      "width": 130,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ruby.vphys_examples:01_scan_area/.root"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "02 ",
+          "color": "aqua"
+        },
+        {
+          "type": "object",
+          "atlas": "minecraft:items",
+          "sprite": "item/barrier"
+        },
+        {
+          "text": " Clear",
+          "color": "aqua"
+        }
+      ],
+      "tooltip": {
+        "text": "ruby.vphys_examples:02_clear/.root"
+      },
+      "width": 130,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ruby.vphys_examples:02_clear/.root"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "03 ",
+          "color": "white"
+        },
+        {
+          "type": "object",
+          "atlas": "minecraft:blocks",
+          "sprite": "block/tnt_side"
+        },
+        {
+          "text": " Throwable TNT"
+        }
+      ],
+      "tooltip": {
+        "text": "ruby.vphys_examples:03_throwable_tnt/.root"
+      },
+      "width": 130,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ruby.vphys_examples:03_throwable_tnt/.root"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "04 ",
+          "color": "white"
+        },
+        {
+          "type": "object",
+          "atlas": "minecraft:items",
+          "sprite": "item/breeze_rod"
+        },
+        {
+          "text": " Grab beam"
+        }
+      ],
+      "tooltip": {
+        "text": "ruby.vphys_examples:04_grab_beam/.root"
+      },
+      "width": 130,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ruby.vphys_examples:04_grab_beam/.root"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "05 ",
+          "color": "white"
+        },
+        {
+          "type": "object",
+          "atlas": "minecraft:blocks",
+          "sprite": "block/glass"
+        },
+        {
+          "text": " Fragile glass"
+        }
+      ],
+      "tooltip": {
+        "text": "ruby.vphys_examples:05_fragile_glass/.root"
+      },
+      "width": 130,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ruby.vphys_examples:05_fragile_glass/.root"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "06 ",
+          "color": "white"
+        },
+        {
+          "type": "object",
+          "atlas": "minecraft:blocks",
+          "sprite": "block/crafting_table_front"
+        },
+        {
+          "text": " Block"
+        }
+      ],
+      "tooltip": {
+        "text": "ruby.vphys_examples:06_block/.root"
+      },
+      "width": 130,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ruby.vphys_examples:06_block/.root"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "07 ",
+          "color": "white"
+        },
+        {
+          "type": "object",
+          "atlas": "minecraft:items",
+          "sprite": "item/diamond"
+        },
+        {
+          "text": " Item"
+        }
+      ],
+      "tooltip": {
+        "text": "ruby.vphys_examples:07_item/.root"
+      },
+      "width": 130,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ruby.vphys_examples:07_item/.root"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "08 ",
+          "color": "white"
+        },
+        {
+          "type": "object",
+          "atlas": "minecraft:blocks",
+          "sprite": "block/slime_block"
+        },
+        {
+          "text": " Bouncy ball"
+        }
+      ],
+      "tooltip": {
+        "text": "ruby.vphys_examples:08_bouncy_ball/.root"
+      },
+      "width": 130,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ruby.vphys_examples:08_bouncy_ball/.root"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "09 ",
+          "color": "white"
+        },
+        {
+          "type": "object",
+          "atlas": "minecraft:items",
+          "sprite": "item/name_tag"
+        },
+        {
+          "text": " Your head"
+        }
+      ],
+      "tooltip": {
+        "text": "ruby.vphys_examples:09_your_head/.root"
+      },
+      "width": 130,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ruby.vphys_examples:09_your_head/.root"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "10 ",
+          "color": "white"
+        },
+        {
+          "type": "object",
+          "atlas": "minecraft:items",
+          "sprite": "item/heart_pottery_sherd"
+        },
+        {
+          "text": " Pot"
+        }
+      ],
+      "tooltip": {
+        "text": "ruby.vphys_examples:10_pot/.root"
+      },
+      "width": 130,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ruby.vphys_examples:10_pot/.root"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "11 ",
+          "color": "white"
+        },
+        {
+          "type": "object",
+          "atlas": "minecraft:blocks",
+          "sprite": "block/oak_planks"
+        },
+        {
+          "text": " Tower"
+        }
+      ],
+      "tooltip": {
+        "text": "ruby.vphys_examples:11_tower/.root"
+      },
+      "width": 130,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ruby.vphys_examples:11_tower/.root"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "12 ",
+          "color": "white"
+        },
+        {
+          "type": "object",
+          "atlas": "minecraft:blocks",
+          "sprite": "block/sandstone_top"
+        },
+        {
+          "text": " Pyramid"
+        }
+      ],
+      "tooltip": {
+        "text": "ruby.vphys_examples:12_pyramid/.root"
+      },
+      "width": 130,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ruby.vphys_examples:12_pyramid/.root"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "13 ",
+          "color": "white"
+        },
+        {
+          "type": "object",
+          "atlas": "minecraft:blocks",
+          "sprite": "block/white_concrete"
+        },
+        {
+          "text": " Dominoes"
+        }
+      ],
+      "tooltip": {
+        "text": "ruby.vphys_examples:13_dominoes/.root"
+      },
+      "width": 130,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ruby.vphys_examples:13_dominoes/.root"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "14 ",
+          "color": "white"
+        },
+        {
+          "type": "object",
+          "atlas": "minecraft:items",
+          "sprite": "item/firework_rocket"
+        },
+        {
+          "text": " Launch nearest"
+        }
+      ],
+      "tooltip": {
+        "text": "ruby.vphys_examples:14_launch_nearest/.root"
+      },
+      "width": 130,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ruby.vphys_examples:14_launch_nearest/.root"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "15 ",
+          "color": "white"
+        },
+        {
+          "type": "object",
+          "atlas": "minecraft:items",
+          "sprite": "item/spyglass"
+        },
+        {
+          "text": " Inspect nearest"
+        }
+      ],
+      "tooltip": {
+        "text": "ruby.vphys_examples:15_inspect_nearest/.root"
+      },
+      "width": 130,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function ruby.vphys_examples:15_inspect_nearest/.root"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": {
+      "translate": "gui.done"
+    }
+  }
+}

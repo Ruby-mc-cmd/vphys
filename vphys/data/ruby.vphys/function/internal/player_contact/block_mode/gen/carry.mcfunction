@@ -1,0 +1,1 @@
+data modify storage ruby.vphys:w pl.dl.y set compute default float {type:"add",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"pl.dl.y"},{type:"sub",left:{type:"storage",storage:"ruby.vphys:w",path:"pl.vv"},right:{type:"storage",storage:"ruby.vphys:w",path:"pl.q.y"}}]}

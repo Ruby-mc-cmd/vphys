@@ -1,0 +1,1 @@
+tellraw @s [{"text":"[ruby.vphys] region ","color":"gray"},{"storage":"ruby.vphys:state","nbt":"region","color":"white"},{"text":"  scan done: "},{"storage":"ruby.vphys:map","nbt":"ready","color":"white"}]

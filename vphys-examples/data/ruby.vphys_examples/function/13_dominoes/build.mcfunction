@@ -1,0 +1,12 @@
+function ruby.vphys:spawn_item {args:{item:"minecraft:white_concrete",size:[1.5,3,0.36],mass:20,pos:"~ ~1.56 ~4.00",tag:"ruby.vphys_examples.d0"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:white_concrete",size:[1.5,3,0.36],mass:20,pos:"~ ~1.56 ~5.65",tag:"ruby.vphys_examples.dom"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:white_concrete",size:[1.5,3,0.36],mass:20,pos:"~ ~1.56 ~7.30",tag:"ruby.vphys_examples.dom"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:white_concrete",size:[1.5,3,0.36],mass:20,pos:"~ ~1.56 ~8.95",tag:"ruby.vphys_examples.dom"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:white_concrete",size:[1.5,3,0.36],mass:20,pos:"~ ~1.56 ~10.60",tag:"ruby.vphys_examples.dom"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:white_concrete",size:[1.5,3,0.36],mass:20,pos:"~ ~1.56 ~12.25",tag:"ruby.vphys_examples.dom"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:white_concrete",size:[1.5,3,0.36],mass:20,pos:"~ ~1.56 ~13.90",tag:"ruby.vphys_examples.dom"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:white_concrete",size:[1.5,3,0.36],mass:20,pos:"~ ~1.56 ~15.55",tag:"ruby.vphys_examples.dom"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:white_concrete",size:[1.5,3,0.36],mass:20,pos:"~ ~1.56 ~17.20",tag:"ruby.vphys_examples.dom"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:white_concrete",size:[1.5,3,0.36],mass:20,pos:"~ ~1.56 ~18.85",tag:"ruby.vphys_examples.dom"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:white_concrete",size:[1.5,3,0.36],mass:20,pos:"~ ~1.56 ~20.50",tag:"ruby.vphys_examples.dom"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:white_concrete",size:[1.5,3,0.36],mass:20,pos:"~ ~1.56 ~22.15",tag:"ruby.vphys_examples.dom"}}

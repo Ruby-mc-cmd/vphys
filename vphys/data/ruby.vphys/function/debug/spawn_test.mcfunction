@@ -1,0 +1,10 @@
+function ruby.vphys:spawn_item {args:{item:"minecraft:gold_block",size:0.5,mass:4,pos:"~-2 ~3 ~-2"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:iron_block",size:0.6,mass:6,pos:"~0 ~3 ~-2"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:diamond_block",size:0.4,mass:3,pos:"~2 ~3 ~-2"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:emerald_block",size:0.8,mass:10,pos:"~-2 ~3 ~0"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:redstone_block",size:0.5,mass:4,pos:"~0 ~3 ~0"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:gold_block",size:0.5,mass:4,pos:"~2 ~3 ~0"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:iron_block",size:0.6,mass:6,pos:"~-2 ~3 ~2"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:diamond_block",size:0.4,mass:3,pos:"~0 ~3 ~2"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:emerald_block",size:0.8,mass:10,pos:"~2 ~3 ~2"}}
+function ruby.vphys:spawn_item {args:{item:"minecraft:redstone_block",size:0.5,mass:4,pos:"~1 ~3 ~1"}}

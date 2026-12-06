@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "minecraft:cactus",
+      "required": false
+    },
+    {
+      "id": "minecraft:honey_block",
+      "required": false
+    }
+  ]
+}

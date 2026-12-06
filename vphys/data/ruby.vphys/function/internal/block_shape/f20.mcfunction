@@ -1,0 +1,7 @@
+execute if block ~ ~ ~ #ruby.vphys:shape/f20[facing=down] run return run data modify storage ruby.vphys:w sc.cell set value {s:[{a:0.1875f,b:0.5625f,c:0.1875f,d:0.8125f,e:1.0f,f:0.8125f}],o:{xn:1b,xp:1b,yn:1b,yp:1b,zn:1b,zp:1b}}
+execute if block ~ ~ ~ #ruby.vphys:shape/f20[facing=east] run return run data modify storage ruby.vphys:w sc.cell set value {s:[{a:0.0f,b:0.1875f,c:0.1875f,d:0.4375f,e:0.8125f,f:0.8125f}],o:{xn:1b,xp:1b,yn:1b,yp:1b,zn:1b,zp:1b}}
+execute if block ~ ~ ~ #ruby.vphys:shape/f20[facing=north] run return run data modify storage ruby.vphys:w sc.cell set value {s:[{a:0.1875f,b:0.1875f,c:0.5625f,d:0.8125f,e:0.8125f,f:1.0f}],o:{xn:1b,xp:1b,yn:1b,yp:1b,zn:1b,zp:1b}}
+execute if block ~ ~ ~ #ruby.vphys:shape/f20[facing=south] run return run data modify storage ruby.vphys:w sc.cell set value {s:[{a:0.1875f,b:0.1875f,c:0.0f,d:0.8125f,e:0.8125f,f:0.4375f}],o:{xn:1b,xp:1b,yn:1b,yp:1b,zn:1b,zp:1b}}
+execute if block ~ ~ ~ #ruby.vphys:shape/f20[facing=up] run return run data modify storage ruby.vphys:w sc.cell set value {s:[{a:0.1875f,b:0.0f,c:0.1875f,d:0.8125f,e:0.4375f,f:0.8125f}],o:{xn:1b,xp:1b,yn:1b,yp:1b,zn:1b,zp:1b}}
+execute if block ~ ~ ~ #ruby.vphys:shape/f20[facing=west] run return run data modify storage ruby.vphys:w sc.cell set value {s:[{a:0.5625f,b:0.1875f,c:0.1875f,d:1.0f,e:0.8125f,f:0.8125f}],o:{xn:1b,xp:1b,yn:1b,yp:1b,zn:1b,zp:1b}}
+function ruby.vphys:internal/terrain_scan/unknown

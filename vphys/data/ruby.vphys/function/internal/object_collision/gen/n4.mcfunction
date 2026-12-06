@@ -1,0 +1,5 @@
+execute store result score #sgn ruby.vphys run compute default float {type:"add",inputs:[{type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"ob.R.a01"},{type:"sub",left:{type:"storage",storage:"ruby.vphys:w",path:"pga.x"},right:{type:"storage",storage:"ruby.vphys:w",path:"pgb.x"}}]},{type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"ob.R.a11"},{type:"sub",left:{type:"storage",storage:"ruby.vphys:w",path:"pga.y"},right:{type:"storage",storage:"ruby.vphys:w",path:"pgb.y"}}]},{type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"ob.R.a21"},{type:"sub",left:{type:"storage",storage:"ruby.vphys:w",path:"pga.z"},right:{type:"storage",storage:"ruby.vphys:w",path:"pgb.z"}}]}]} 1000000
+data modify storage ruby.vphys:w pn.x set from storage ruby.vphys:w ob.R.a01
+data modify storage ruby.vphys:w pn.y set from storage ruby.vphys:w ob.R.a11
+data modify storage ruby.vphys:w pn.z set from storage ruby.vphys:w ob.R.a21
+execute if score #sgn ruby.vphys matches ..-1 run function ruby.vphys:internal/object_collision/gen/flip

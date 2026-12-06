@@ -1,0 +1,1 @@
+tellraw @s [{"text":"[ruby.vphys] blocks with no shape data: ","color":"yellow"},{"score":{"name":"#unknown","objective":"ruby.vphys"}},{"text":" kinds: "},{"storage":"ruby.vphys:map","nbt":"unknown","color":"white"}]

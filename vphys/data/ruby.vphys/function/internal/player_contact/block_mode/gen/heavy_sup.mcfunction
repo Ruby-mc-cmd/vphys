@@ -1,0 +1,1 @@
+execute store result score #t ruby.vphys run compute default float {type:"sub",left:{type:"storage",storage:"ruby.vphys:w",path:"o.m"},right:{type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"pmass"},3.0f]}} 1

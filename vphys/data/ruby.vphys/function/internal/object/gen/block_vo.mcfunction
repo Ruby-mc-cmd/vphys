@@ -1,0 +1,3 @@
+data modify storage ruby.vphys:w o.vo.x set compute default float {type:"sub",left:{type:"storage",storage:"ruby.vphys:w",path:"o.vb.x"},right:0.5f}
+data modify storage ruby.vphys:w o.vo.y set compute default float {type:"sub",left:{type:"storage",storage:"ruby.vphys:w",path:"o.vb.y"},right:{type:"div",left:{type:"storage",storage:"ruby.vphys:w",path:"o.s.y"},right:{type:"mul",inputs:[{type:"max",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.vs.y"},0.0001f]},2.0f]}}}
+data modify storage ruby.vphys:w o.vo.z set compute default float {type:"sub",left:{type:"storage",storage:"ruby.vphys:w",path:"o.vb.z"},right:0.5f}

@@ -1,0 +1,12 @@
+execute if score #pc ruby.vphys matches 0 run function ruby.vphys:internal/player_contact/gen/n0m
+execute if score #pc ruby.vphys matches 1 run function ruby.vphys:internal/player_contact/gen/n0p
+execute if score #pc ruby.vphys matches 2 run function ruby.vphys:internal/player_contact/gen/n1m
+execute if score #pc ruby.vphys matches 3 run function ruby.vphys:internal/player_contact/gen/n1p
+execute if score #pc ruby.vphys matches 4 run function ruby.vphys:internal/player_contact/gen/n2m
+execute if score #pc ruby.vphys matches 5 run function ruby.vphys:internal/player_contact/gen/n2p
+execute if score #pc ruby.vphys matches 6 run function ruby.vphys:internal/player_contact/gen/n3m
+execute if score #pc ruby.vphys matches 7 run function ruby.vphys:internal/player_contact/gen/n3p
+execute if score #pc ruby.vphys matches 8 run function ruby.vphys:internal/player_contact/gen/n4m
+execute if score #pc ruby.vphys matches 9 run function ruby.vphys:internal/player_contact/gen/n4p
+execute if score #pc ruby.vphys matches 10 run function ruby.vphys:internal/player_contact/gen/n5m
+execute if score #pc ruby.vphys matches 11 run function ruby.vphys:internal/player_contact/gen/n5p

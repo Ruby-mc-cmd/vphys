@@ -1,0 +1,8 @@
+execute if block ~ ~ ~ #ruby.vphys:shape/f23[bites=0] run return run data modify storage ruby.vphys:w sc.cell set value {s:[{a:0.0625f,b:0.0f,c:0.0625f,d:0.9375f,e:0.5f,f:0.9375f}],o:{xn:1b,xp:1b,yn:1b,yp:1b,zn:1b,zp:1b}}
+execute if block ~ ~ ~ #ruby.vphys:shape/f23[bites=1] run return run data modify storage ruby.vphys:w sc.cell set value {s:[{a:0.1875f,b:0.0f,c:0.0625f,d:0.9375f,e:0.5f,f:0.9375f}],o:{xn:1b,xp:1b,yn:1b,yp:1b,zn:1b,zp:1b}}
+execute if block ~ ~ ~ #ruby.vphys:shape/f23[bites=2] run return run data modify storage ruby.vphys:w sc.cell set value {s:[{a:0.3125f,b:0.0f,c:0.0625f,d:0.9375f,e:0.5f,f:0.9375f}],o:{xn:1b,xp:1b,yn:1b,yp:1b,zn:1b,zp:1b}}
+execute if block ~ ~ ~ #ruby.vphys:shape/f23[bites=3] run return run data modify storage ruby.vphys:w sc.cell set value {s:[{a:0.4375f,b:0.0f,c:0.0625f,d:0.9375f,e:0.5f,f:0.9375f}],o:{xn:1b,xp:1b,yn:1b,yp:1b,zn:1b,zp:1b}}
+execute if block ~ ~ ~ #ruby.vphys:shape/f23[bites=4] run return run data modify storage ruby.vphys:w sc.cell set value {s:[{a:0.5625f,b:0.0f,c:0.0625f,d:0.9375f,e:0.5f,f:0.9375f}],o:{xn:1b,xp:1b,yn:1b,yp:1b,zn:1b,zp:1b}}
+execute if block ~ ~ ~ #ruby.vphys:shape/f23[bites=5] run return run data modify storage ruby.vphys:w sc.cell set value {s:[{a:0.6875f,b:0.0f,c:0.0625f,d:0.9375f,e:0.5f,f:0.9375f}],o:{xn:1b,xp:1b,yn:1b,yp:1b,zn:1b,zp:1b}}
+execute if block ~ ~ ~ #ruby.vphys:shape/f23[bites=6] run return run data modify storage ruby.vphys:w sc.cell set value {s:[{a:0.8125f,b:0.0f,c:0.0625f,d:0.9375f,e:0.5f,f:0.9375f}],o:{xn:1b,xp:1b,yn:1b,yp:1b,zn:1b,zp:1b}}
+function ruby.vphys:internal/terrain_scan/unknown

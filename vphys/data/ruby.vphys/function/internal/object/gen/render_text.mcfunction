@@ -1,0 +1,15 @@
+data modify storage ruby.vphys:w mat set value [0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,1.0f]
+data modify storage ruby.vphys:w mat[0] set compute default float {type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a00"},-0.5f]}
+data modify storage ruby.vphys:w mat[1] set compute default float {type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a01"},0.5f]}
+data modify storage ruby.vphys:w mat[2] set compute default float {type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a02"},-0.5f]}
+data modify storage ruby.vphys:w mat[3] set compute default float {type:"add",inputs:[{type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a00"},{type:"storage",storage:"ruby.vphys:w",path:"o.vt.x"}]},{type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a01"},{type:"storage",storage:"ruby.vphys:w",path:"o.vt.y"}]},{type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a02"},{type:"storage",storage:"ruby.vphys:w",path:"o.vt.z"}]}]}
+data modify storage ruby.vphys:w mat[4] set compute default float {type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a10"},-0.5f]}
+data modify storage ruby.vphys:w mat[5] set compute default float {type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a11"},0.5f]}
+data modify storage ruby.vphys:w mat[6] set compute default float {type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a12"},-0.5f]}
+data modify storage ruby.vphys:w mat[7] set compute default float {type:"add",inputs:[{type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a10"},{type:"storage",storage:"ruby.vphys:w",path:"o.vt.x"}]},{type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a11"},{type:"storage",storage:"ruby.vphys:w",path:"o.vt.y"}]},{type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a12"},{type:"storage",storage:"ruby.vphys:w",path:"o.vt.z"}]}]}
+data modify storage ruby.vphys:w mat[8] set compute default float {type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a20"},-0.5f]}
+data modify storage ruby.vphys:w mat[9] set compute default float {type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a21"},0.5f]}
+data modify storage ruby.vphys:w mat[10] set compute default float {type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a22"},-0.5f]}
+data modify storage ruby.vphys:w mat[11] set compute default float {type:"add",inputs:[{type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a20"},{type:"storage",storage:"ruby.vphys:w",path:"o.vt.x"}]},{type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a21"},{type:"storage",storage:"ruby.vphys:w",path:"o.vt.y"}]},{type:"mul",inputs:[{type:"storage",storage:"ruby.vphys:w",path:"o.R.a22"},{type:"storage",storage:"ruby.vphys:w",path:"o.vt.z"}]}]}
+data modify entity @s transformation set from storage ruby.vphys:w mat
+data modify entity @s start_interpolation set value 0

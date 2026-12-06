@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ruby.vphys:tick/terrain_scan",
+    "ruby.vphys:tick/explosion",
+    "ruby.vphys:tick/objects_even",
+    "ruby.vphys:tick/objects_odd",
+    "ruby.vphys:tick/debug_draw"
+  ]
+}
